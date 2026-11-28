@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/setpassword/static/css/main.b475f95c.css",
+    "main.js": "/setpassword/static/js/main.4f91209c.js",
+    "static/js/453.5ca51a0f.chunk.js": "/setpassword/static/js/453.5ca51a0f.chunk.js",
+    "static/media/login_back_img2.jpg": "/setpassword/static/media/login_back_img2.8a200e81fe9c1d0c6b69.jpg",
+    "static/media/Proxima Nova Bold.otf": "/setpassword/static/media/Proxima Nova Bold.fcaab2524c5baabd71f6.otf",
+    "static/media/Proxima Nova Extrabold.otf": "/setpassword/static/media/Proxima Nova Extrabold.53156c585a42e6a1382d.otf",
+    "static/media/ProximaNova-Regular.otf": "/setpassword/static/media/ProximaNova-Regular.ea03f826587148b7335d.otf",
+    "static/media/Proxima Nova Black.otf": "/setpassword/static/media/Proxima Nova Black.120f91ca1cfeced5a5ac.otf",
+    "static/media/Proxima Nova Semibold.otf": "/setpassword/static/media/Proxima Nova Semibold.815823c606e8fb5e1338.otf",
+    "static/media/Proxima Nova Thin.otf": "/setpassword/static/media/Proxima Nova Thin.e700c29b9bb60e33a161.otf",
+    "static/media/Proxima Nova Alt Light.otf": "/setpassword/static/media/Proxima Nova Alt Light.3a7c914cbc8035135c38.otf",
+    "static/media/hipaa_logo.png": "/setpassword/static/media/hipaa_logo.1c5e82b395106c0d50c5.png",
+    "static/media/update_password.svg": "/setpassword/static/media/update_password.5be2b4e38ca54e82653192fb80045542.svg",
+    "index.html": "/setpassword/index.html",
+    "main.b475f95c.css.map": "/setpassword/static/css/main.b475f95c.css.map",
+    "main.4f91209c.js.map": "/setpassword/static/js/main.4f91209c.js.map",
+    "453.5ca51a0f.chunk.js.map": "/setpassword/static/js/453.5ca51a0f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b475f95c.css",
+    "static/js/main.4f91209c.js"
+  ]
+}
